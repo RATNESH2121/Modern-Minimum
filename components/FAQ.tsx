@@ -4,20 +4,20 @@ import { Plus, Minus } from 'lucide-react';
 
 const FAQS: FAQItem[] = [
   {
-    question: "Do you accept dental insurance?",
-    answer: "Yes! We work with most major insurance providers including Delta Dental, MetLife, Cigna, and Aetna. Our team handles all the paperwork for you."
+    question: "Do you offer EMI or flexible payment options?",
+    answer: "Yes, we believe quality dental care should be accessible. We offer 0% interest EMI options for major treatments and accept all major credit cards, UPI, and insurance plans."
   },
   {
-    question: "How long does a typical checkup take?",
-    answer: "A standard comprehensive exam and cleaning takes about 45-60 minutes. We value your time and pride ourselves on running exactly on schedule."
+    question: "Will the treatment be painful?",
+    answer: "We specialize in 'Pain-Free Dentistry'. Using advanced numbing gels and computer-controlled anesthesia, most of our patients say they didn't feel a thing!"
   },
   {
-    question: "Is the teeth whitening process painful?",
-    answer: "Not at all. Our new LaserTech system includes a desensitizing agent that ensures 99% of patients experience zero sensitivity during or after the treatment."
+    question: "How long do appointments usually take?",
+    answer: "We value your time. Most check-ups are done in 30 minutes. For procedures, we give you a precise time estimate beforehand so you can plan your day."
   },
   {
-    question: "Do you offer sedation dentistry?",
-    answer: "Absolutely. We offer various levels of sedation from nitrous oxide (laughing gas) to oral sedation for anxious patients. Your comfort is our top priority."
+    question: "Are there any hidden charges?",
+    answer: "Absolutely not. We believe in complete transparency. You will receive a detailed cost breakdown before we start any procedure. No surprises."
   }
 ];
 
@@ -36,8 +36,8 @@ export const FAQ: React.FC = () => {
           {FAQS.map((faq, idx) => {
             const isOpen = openIndex === idx;
             return (
-              <div 
-                key={idx} 
+              <div
+                key={idx}
                 className={`border rounded-2xl transition-all duration-300 ${isOpen ? 'border-cyan-200 bg-cyan-50/30' : 'border-slate-200 hover:border-slate-300'}`}
               >
                 <button
@@ -51,7 +51,7 @@ export const FAQ: React.FC = () => {
                     {isOpen ? <Minus size={20} /> : <Plus size={20} />}
                   </span>
                 </button>
-                <div 
+                <div
                   className={`overflow-hidden transition-all duration-300 ease-in-out ${isOpen ? 'max-h-48 opacity-100' : 'max-h-0 opacity-0'}`}
                 >
                   <p className="p-6 pt-0 text-slate-600 leading-relaxed">

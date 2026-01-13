@@ -14,9 +14,9 @@ const NAV_ITEMS: NavItem[] = [
 ];
 
 const ToothIcon = ({ className }: { className?: string }) => (
-  <svg 
-    viewBox="0 0 24 24" 
-    fill="currentColor" 
+  <svg
+    viewBox="0 0 24 24"
+    fill="currentColor"
     className={className}
     xmlns="http://www.w3.org/2000/svg"
   >
@@ -37,10 +37,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onBookClick }) => {
   }, []);
 
   return (
-    <nav 
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled || mobileMenuOpen ? 'bg-white/90 backdrop-blur-md border-b border-slate-200/70 py-3 shadow-sm' : 'bg-transparent py-5'
-      }`}
+    <nav
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled || mobileMenuOpen ? 'bg-white/90 backdrop-blur-md border-b border-slate-200/70 py-3 shadow-sm' : 'bg-transparent py-5'
+        }`}
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
@@ -56,22 +55,22 @@ export const Navbar: React.FC<NavbarProps> = ({ onBookClick }) => {
         {/* Desktop Nav */}
         <div className="hidden md:flex items-center gap-8">
           {NAV_ITEMS.map((item) => (
-            <a 
-              key={item.label} 
+            <a
+              key={item.label}
               href={item.href}
               className="text-sm font-semibold text-slate-600 hover:text-cyan-600 transition-colors"
             >
               {item.label}
             </a>
           ))}
-          
+
           <div className="h-6 w-px bg-slate-200 mx-2" />
-          
-          <a href="tel:5551234567" className="flex items-center gap-2 text-slate-700 font-bold hover:text-cyan-600 transition-colors">
+
+          <a href="tel:+919988776655" className="flex items-center gap-2 text-slate-700 font-bold hover:text-cyan-600 transition-colors">
             <div className="w-8 h-8 rounded-full bg-cyan-50 flex items-center justify-center text-cyan-600">
-                <Phone size={14} />
+              <Phone size={14} />
             </div>
-            <span className="text-sm">(555) 123-4567</span>
+            <span className="text-sm">+91 99887 76655</span>
           </a>
 
           <Button variant="gradient" size="sm" onClick={onBookClick}>
@@ -80,7 +79,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onBookClick }) => {
         </div>
 
         {/* Mobile Toggle */}
-        <button 
+        <button
           className="md:hidden text-slate-600 p-2"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
         >
@@ -92,8 +91,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onBookClick }) => {
       {mobileMenuOpen && (
         <div className="absolute top-full left-0 right-0 bg-white border-b border-slate-100 p-6 flex flex-col gap-4 shadow-xl md:hidden animate-fade-in">
           {NAV_ITEMS.map((item) => (
-            <a 
-              key={item.label} 
+            <a
+              key={item.label}
               href={item.href}
               className="text-lg font-medium text-slate-600 py-2 border-b border-slate-50"
               onClick={() => setMobileMenuOpen(false)}
@@ -101,9 +100,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onBookClick }) => {
               {item.label}
             </a>
           ))}
-           <a href="tel:5551234567" className="flex items-center gap-2 text-slate-900 font-bold py-2">
-            <Phone size={18} className="text-cyan-600"/>
-            (555) 123-4567
+          <a href="tel:+919988776655" className="flex items-center gap-2 text-slate-900 font-bold py-2">
+            <Phone size={18} className="text-cyan-600" />
+            +91 99887 76655
           </a>
           <Button variant="gradient" fullWidth onClick={() => {
             setMobileMenuOpen(false);

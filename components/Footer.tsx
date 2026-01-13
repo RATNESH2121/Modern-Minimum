@@ -18,6 +18,11 @@ export const Footer: React.FC = () => {
             <p className="text-slate-400 leading-relaxed">
               Redefining dental care through technology, transparency, and a human-first approach.
             </p>
+            <div className="text-slate-400 text-sm space-y-1">
+              <p>Plot No. 42, Jubilee Hills,</p>
+              <p>Hyderabad, Telangana 500033</p>
+              <p>+91 99887 76655</p>
+            </div>
             <div className="flex gap-4">
               {[Instagram, Twitter, Facebook].map((Icon, i) => (
                 <a key={i} href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-cyan-600 hover:text-white transition-all">
@@ -54,9 +59,9 @@ export const Footer: React.FC = () => {
             <h4 className="font-bold text-lg mb-6">Stay Updated</h4>
             <p className="text-slate-400 mb-4">Get the latest on dental health and exclusive offers.</p>
             <div className="flex gap-2">
-              <input 
-                type="email" 
-                placeholder="Enter email" 
+              <input
+                type="email"
+                placeholder="Enter email"
                 className="bg-slate-800 border-none rounded-lg px-4 py-3 text-sm text-white focus:ring-2 focus:ring-cyan-500 outline-none w-full"
               />
               <Button variant="gradient" className="px-4">
